@@ -1,0 +1,37 @@
+.page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  width: min(920px, 100%);
+  display: grid;
+  gap: 24px;
+}
+
+.intro {
+  max-width: 640px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #64748b;
+  font-size: 0.78rem;
+}
+
+.heroTitle {
+  margin: 0 0 10px;
+  font-size: clamp(2.3rem, 4vw, 3.2rem);
+  color: #0f172a;
+}
+
+.heroText {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #475569;
+  line-height: 1.7;
+}
