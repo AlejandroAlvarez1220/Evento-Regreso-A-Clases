@@ -1,15 +1,19 @@
 # Regreso a Clases — Matrícula Académica
 
-Aplicación web ficticia de matrícula universitaria diseñada para simular un sistema académico moderno y premium. El proyecto fue creado como una experiencia de demostración para un evento promocional y no representa un producto real de matrícula.
+Aplicación web ficticia de matrícula universitaria diseñada para simular un sistema académico moderno, premium y fluido. El proyecto fue creado como experiencia de demostración para un evento promocional y no representa un producto real de matrícula.
+
+## Descripción
+
+Esta interfaz presenta un flujo completo de matrícula académica en una experiencia que se siente cercana a un software SaaS institucional. El usuario puede iniciar el proceso, seleccionar materias, ver el progreso en tiempo real y llegar a un modal final con una sorpresa promocional del evento.
 
 ## Características
 
-- Flujo completo de matrícula con pantallas de inicio, carga y éxito
-- Interfaz premium inspirada en productos SaaS modernos
-- Animaciones suaves con Framer Motion
+- Pantalla inicial con tarjeta institucional elegante
+- Flujo de matrícula interactivo y realista
 - Progreso visual de materias matriculadas
-- Modal de confirmación con confeti y detalles del evento
-- Diseño responsive y accesible
+- Animaciones suaves con Framer Motion
+- Modal final con confeti y detalles del evento
+- Diseño responsive, accesible y con estilo personalizado
 
 ## Tecnologías
 
@@ -48,13 +52,12 @@ src/
   main.tsx
 ```
 
+## Capturas
+
+- Pantalla inicial: presentación del proceso de matrícula
+- Panel de matrícula: selección de materias disponibles
+- Modal final: anuncio del evento universitario
+
 ## Nota
 
 Este sistema es completamente ficticio y fue desarrollado únicamente con fines demostrativos y publicitarios.
-
-## Capturas
-
-- Pantalla inicial: lista para mostrar en video promocional
-- Panel de matrícula: experiencia de selección de materias
-- Modal final: anuncio del evento universitario
-
