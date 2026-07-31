@@ -19,19 +19,19 @@
   margin: 0 0 10px;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #64748b;
+  color: #D49E00;
   font-size: 0.78rem;
 }
 
 .heroTitle {
   margin: 0 0 10px;
   font-size: clamp(2.3rem, 4vw, 3.2rem);
-  color: #0f172a;
+  color: #D49E00;
 }
 
 .heroText {
   margin: 0;
   font-size: 1.05rem;
-  color: #475569;
+  color: #D49E00;
   line-height: 1.7;
 }
